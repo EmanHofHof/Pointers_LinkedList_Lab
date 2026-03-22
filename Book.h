@@ -1,3 +1,7 @@
+//Name: Ethan Hofsteen
+//Date: 3/21/26
+//Class: MSCI-272
+//Purpose: Define book object that will be stored in inventory class
 #ifndef BOOK_H
 #define BOOK_H
 

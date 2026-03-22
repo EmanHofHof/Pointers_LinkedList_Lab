@@ -1,3 +1,7 @@
+//Name: Ethan Hofsteen
+//Date: 3/21/26
+//Class: MSCI-272
+//Purpose: Define functions for the book class outlined in Book.h
 #include "Book.h"
 #include <iostream>
 

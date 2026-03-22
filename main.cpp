@@ -1,3 +1,7 @@
+//Name: Ethan Hofsteen
+//Date: 3/21/26
+//Class: MSCI-272
+//Purpose: test functionality on Inventory and book classes
 /*
  * Book Inventory Management System
  * Author: [Your Name]
